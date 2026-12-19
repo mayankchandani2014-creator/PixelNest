@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="PixelNest — discover creative, learning and productivity tools in one place.">
+  <title>PixelNest — Discover More. Create Anything.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#home"><span class="logo-icon">P</span> PixelNest<span class="logo-dot">.</span></a>
+
+    <button class="menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="mainNavigation" class="navigation">
+      <a href="#home">Home</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#features">Features</a>
+      <a href="#tools">Tools</a>
+      <a href="#favourites">Favourites</a>
+      <a href="#recently-viewed">Recently Viewed</a>
+      <a href="#personalisation">Personalise</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="nav-cta" href="#tools">Explore Now <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <span class="eyebrow"><span class="status-dot"></span> YOUR DIGITAL DISCOVERY SPACE</span>
+        <h1>Discover more.<br><span>Create anything.</span></h1>
+        <p>One place. Endless possibilities. Explore handpicked websites and tools designed to help you learn, create and get things done.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#tools">Explore tools <span>→</span></a>
+          <a class="button-secondary" href="#features">Discover PixelNest</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Your next favourite tool is waiting.</div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-card hero-card-main">
+          <div class="hero-card-top"><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span></div>
+          <div class="hero-symbol">✦</div>
+          <h3>Explore your ideas.</h3>
+          <p>Find the tools to make them real.</p>
+          <div class="hero-card-line"></div>
+          <div class="hero-card-line short"></div>
+        </div>
+        <div class="floating-chip chip-one">✧ Creativity</div>
+        <div class="floating-chip chip-two">⌘ Productivity</div>
+        <div class="floating-chip chip-three">✦ Discovery</div>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="section-heading reveal">
+        <span class="eyebrow">YOUR SPACE</span>
+        <h2 id="dashboardWelcome">Welcome to <span>PixelNest.</span></h2>
+        <p>Your personal starting point for discovering useful digital tools.</p>
+      </div>
+      <div class="stats-grid reveal">
+        <article class="stat-card"><span class="stat-icon">✧</span><strong id="dashboardToolCount">12</strong><span>Available tools</span></article>
+        <article class="stat-card"><span class="stat-icon">◈</span><strong id="dashboardCategoryCount">7</strong><span>Categories</span></article>
+        <article class="stat-card"><span class="stat-icon">♡</span><strong id="dashboardFavouriteCount">0</strong><span>Your favourites</span></article>
+      </div>
+      <div class="dashboard-panels">
+        <article class="dashboard-panel reveal">
+          <div class="panel-heading"><div><span class="eyebrow">HANDPICKED</span><h3>Featured discoveries</h3></div><a href="#tools">View all ↗</a></div>
+          <div class="featured-list">
+            <button class="featured-item" data-featured-tool="canva"><span class="featured-icon">C</span><span><strong>Canva</strong><small>Bring your ideas to life.</small></span><span class="item-arrow">↗</span></button>
+            <button class="featured-item" data-featured-tool="chatgpt"><span class="featured-icon">AI</span><span><strong>ChatGPT</strong><small>Explore ideas and possibilities.</small></span><span class="item-arrow">↗</span></button>
+            <button class="featured-item" data-featured-tool="codepen"><span class="featured-icon">⌘</span><span><strong>CodePen</strong><small>Experiment with code.</small></span><span class="item-arrow">↗</span></button>
+          </div>
+        </article>
+        <article class="dashboard-panel reveal">
+          <div class="panel-heading"><div><span class="eyebrow">MORE TO EXPLORE</span><h3>Recent additions</h3></div></div>
+          <div class="featured-list">
+            <button class="featured-item" data-featured-tool="replit"><span class="featured-icon">R</span><span><strong>Replit</strong><small>Build and experiment with code.</small></span><span class="item-arrow">↗</span></button>
+            <button class="featured-item" data-featured-tool="wolfram-alpha"><span class="featured-icon">W</span><span><strong>Wolfram Alpha</strong><small>Explore answers and knowledge.</small></span><span class="item-arrow">↗</span></button>
+            <button class="featured-item" data-featured-tool="excalidraw"><span class="featured-icon">E</span><span><strong>Excalidraw</strong><small>Sketch and explain ideas.</small></span><span class="item-arrow">↗</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading reveal">
+        <span class="eyebrow">WHY PIXELNEST?</span>
+        <h2>A little space for <span>big ideas.</span></h2>
+        <p>Discover useful resources across different interests and activities.</p>
+      </div>
+      <div class="features-grid">
+        <button class="feature-card reveal" data-feature-filter="productivity"><span class="feature-icon">▤</span><h3>Digital Resources</h3><p>Useful online spaces to organise your work and make everyday tasks easier.</p><span class="feature-link">Explore resources ↗</span></button>
+        <button class="feature-card reveal" data-feature-filter="ai"><span class="feature-icon">✧</span><h3>AI Discoveries</h3><p>Explore AI-powered tools that can help with ideas, research and creativity.</p><span class="feature-link">Explore AI ↗</span></button>
+        <button class="feature-card reveal" data-feature-filter="creativity"><span class="feature-icon">◇</span><h3>Creative Space</h3><p>Find places to experiment, design, draw and bring your imagination to life.</p><span class="feature-link">Get creative ↗</span></button>
+        <button class="feature-card reveal" data-feature-filter="learning"><span class="feature-icon">⌘</span><h3>Learning Corner</h3><p>Discover resources that make learning and exploring new subjects easier.</p><span class="feature-link">Start learning ↗</span></button>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="section-heading reveal">
+        <span class="eyebrow">THE COLLECTION</span>
+        <h2>Explore the <span>toolbox.</span></h2>
+        <p>Find the right tool for whatever you want to do next.</p>
+      </div>
+
+      <div class="tool-controls reveal">
+        <label class="search-box"><span>⌕</span><input id="toolSearch" type="search" placeholder="Search tools..." aria-label="Search tools"><kbd>SEARCH</kbd></label>
+        <label class="sort-box"><span>Sort:</span><select id="toolSort" aria-label="Sort tools"><option value="featured">Featured</option><option value="az">Name: A–Z</option><option value="za">Name: Z–A</option><option value="category">Category</option></select></label>
+      </div>
+
+      <div class="filter-list reveal" aria-label="Filter tools by category">
+        <button class="filter-button active" data-category="all">All tools</button>
+        <button class="filter-button" data-category="design">Design</button>
+        <button class="filter-button" data-category="learning">Learning</button>
+        <button class="filter-button" data-category="editing">Editing</button>
+        <button class="filter-button" data-category="coding">Coding</button>
+        <button class="filter-button" data-category="ai">AI</button>
+        <button class="filter-button" data-category="productivity">Productivity</button>
+        <button class="filter-button" data-category="creativity">Creativity</button>
+      </div>
+
+      <p class="tool-count" id="toolCount" aria-live="polite">Showing 12 tools</p>
+
+      <div class="tools-grid" id="toolsGrid">
+        <article class="tool-card" data-tool="canva" data-category="design"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-canva">C</span><span class="tool-info"><strong>Canva</strong><small>Design presentations, graphics and more.</small><span class="tool-category">DESIGN</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Canva to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="khan-academy" data-category="learning"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-khan">K</span><span class="tool-info"><strong>Khan Academy</strong><small>Learn through free educational lessons.</small><span class="tool-category">LEARNING</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Khan Academy to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="photopea" data-category="editing"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-photopea">P</span><span class="tool-info"><strong>Photopea</strong><small>Edit images directly in your browser.</small><span class="tool-category">EDITING</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Photopea to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="codepen" data-category="coding"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-codepen">⌘</span><span class="tool-info"><strong>CodePen</strong><small>Experiment with HTML, CSS and JavaScript.</small><span class="tool-category">CODING</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add CodePen to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="chatgpt" data-category="ai"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-chatgpt">AI</span><span class="tool-info"><strong>ChatGPT</strong><small>Explore ideas, questions and creativity.</small><span class="tool-category">AI</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add ChatGPT to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="perplexity" data-category="ai"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-perplexity">P</span><span class="tool-info"><strong>Perplexity</strong><small>Explore information with AI-powered search.</small><span class="tool-category">AI</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Perplexity to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="notion" data-category="productivity"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-notion">N</span><span class="tool-info"><strong>Notion</strong><small>Organise notes, projects and ideas.</small><span class="tool-category">PRODUCTIVITY</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Notion to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="google-docs" data-category="productivity"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-google">G</span><span class="tool-info"><strong>Google Docs</strong><small>Create and edit online documents.</small><span class="tool-category">PRODUCTIVITY</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Google Docs to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="excalidraw" data-category="creativity"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-excalidraw">E</span><span class="tool-info"><strong>Excalidraw</strong><small>Draw diagrams and sketch ideas.</small><span class="tool-category">CREATIVITY</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Excalidraw to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="scratch" data-category="creativity"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-scratch">S</span><span class="tool-info"><strong>Scratch</strong><small>Create interactive stories and games.</small><span class="tool-category">CREATIVITY</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Scratch to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="wolfram-alpha" data-category="learning"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-wolfram">W</span><span class="tool-info"><strong>Wolfram Alpha</strong><small>Explore calculations and knowledge.</small><span class="tool-category">LEARNING</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Wolfram Alpha to favourites" aria-pressed="false">♡</button></article>
+        <article class="tool-card" data-tool="replit" data-category="coding"><button class="tool-preview" data-action="preview"><span class="tool-symbol symbol-replit">R</span><span class="tool-info"><strong>Replit</strong><small>Write, run and experiment with code.</small><span class="tool-category">CODING</span></span><span class="tool-arrow">↗</span></button><button class="favourite-button" data-action="favourite" aria-label="Add Replit to favourites" aria-pressed="false">♡</button></article>
+      </div>
+      <div class="empty-state" id="noResults" hidden><span>⌕</span><h3>No tools found</h3><p>Try a different search or category.</p><button class="button-secondary" id="resetTools">Clear filters</button></div>
+    </section>
+
+    <section class="section collection-section" id="favourites">
+      <div class="section-heading reveal"><span class="eyebrow">YOUR COLLECTION</span><h2>Your <span>favourites.</span></h2><p>Your saved tools, all in one place.</p></div>
+      <div class="tools-grid collection-grid" id="favouritesGrid"></div>
+      <div class="empty-state" id="emptyFavourites"><span>♡</span><h3>No favourites yet</h3><p>Tap the heart on any tool to save it here.</p><a class="button-secondary" href="#tools">Explore tools</a></div>
+    </section>
+
+    <section class="section collection-section" id="recently-viewed">
+      <div class="section-heading reveal"><span class="eyebrow">PICK UP WHERE YOU LEFT OFF</span><h2>Recently <span>viewed.</span></h2><p>Your recently explored tools appear here.</p></div>
+      <div class="tools-grid collection-grid" id="recentlyViewedGrid"></div>
+      <div class="empty-state" id="emptyRecentlyViewed"><span>◷</span><h3>Nothing here yet</h3><p>Open a tool to start building your history.</p><a class="button-secondary" href="#tools">Discover tools</a></div>
+    </section>
+
+    <section class="section personalisation-section" id="personalisation">
+      <div class="section-heading reveal"><span class="eyebrow">MAKE IT YOURS</span><h2>Your space, <span>your style.</span></h2><p>Adjust a few settings to personalise your PixelNest experience.</p></div>
+      <div class="settings-panel reveal">
+        <div class="setting-row"><div><h3>Welcome name</h3><p>Choose the name shown on your dashboard.</p></div><input id="welcomeName" type="text" maxlength="25" placeholder="Your name" autocomplete="off"></div>
+        <div class="setting-row"><div><h3>Accent colour</h3><p>Choose your preferred highlight colour.</p></div><select id="accentColour"><option value="purple">Purple</option><option value="blue">Blue</option><option value="pink">Pink</option><option value="green">Green</option></select></div>
+        <div class="setting-row"><div><h3>Appearance</h3><p>Switch between dark and light themes.</p></div><button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false"><span class="theme-toggle-dot"></span><span id="themeLabel">Dark mode</span></button></div>
+        <div class="settings-footer"><p id="settingsMessage" aria-live="polite"></p><button class="button-primary" id="saveSettings">Save preferences <span>→</span></button></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-card reveal"><span class="eyebrow">A WORLD OF POSSIBILITIES</span><h2>Welcome to <span>PixelNest.</span></h2><p>PixelNest is a curated discovery space designed to bring useful digital tools together. Whether you want to learn something new, create something original or organise your ideas, there's always something worth exploring.</p><a class="button-primary" href="#tools">Find your next tool <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home"><span class="logo-icon">P</span> PixelNest<span class="logo-dot">.</span></a>
+    <p>Discover more. Create anything.</p>
+    <span>© <span id="currentYear"></span> PixelNest. All rights reserved.</span>
+  </footer>
+
+  <div class="modal-overlay" id="toolModal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDescription">
+      <button class="modal-close" id="closeModal" aria-label="Close dialog">×</button>
+      <span class="modal-category" id="modalCategory">CATEGORY</span>
+      <div class="modal-symbol" id="modalSymbol">✦</div>
+      <h2 id="modalTitle">Tool name</h2>
+      <p id="modalDescription"></p>
+      <div class="modal-details">
+        <div><span>SKILL LEVEL</span><strong id="modalLevel"></strong></div>
+        <div><span>BEST FOR</span><strong id="modalBestFor"></strong></div>
+      </div>
+      <h3>What you can explore</h3>
+      <ul id="modalFeatures"></ul>
+      <a class="button-primary modal-visit" id="modalVisit" href="#" target="_blank" rel="noopener noreferrer">Visit official website <span>↗</span></a>
+      <p class="modal-note">You'll be opening an external website. Check its terms and privacy information before using it.</p>
+    </section>
+  </div>
+
+  <div class="notification" id="pixelnestNotification" role="status" aria-live="polite" hidden>
+    <span class="notification-icon" id="notificationIcon">✦</span>
+    <div><strong id="notificationTitle">PixelNest</strong><p id="notificationText"></p></div>
+    <button id="closeNotification" aria-label="Close notification">×</button>
+  </div>
+</body>
+</html>
