@@ -235,3 +235,189 @@ body.light-theme .modal-backdrop { background: rgba(30,20,45,.5); }
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
+/* ========================================
+   PIXELNEST GUIDE PAGES
+======================================== */
+
+.guide-card {
+  display: block;
+  color: var(--text);
+  text-decoration: none;
+  min-height: 260px;
+}
+
+.guide-card .feature-link {
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.guide-card:hover .feature-link {
+  color: var(--text);
+}
+
+.guide-page {
+  min-height: 100vh;
+}
+
+.guide-navbar {
+  height: 82px;
+  padding: 0 max(24px, calc((100% - 1000px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(16, 11, 32, .88);
+  backdrop-filter: blur(18px);
+}
+
+.guide-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color .2s, transform .2s;
+}
+
+.guide-back:hover {
+  color: var(--accent);
+  transform: translateX(-3px);
+}
+
+.guide-main {
+  width: min(820px, calc(100% - 48px));
+  margin: auto;
+  padding: 85px 0 100px;
+}
+
+.guide-hero {
+  margin-bottom: 38px;
+}
+
+.guide-hero h1 {
+  font: 700 clamp(38px, 6vw, 58px)/1.12 'Space Grotesk', sans-serif;
+  letter-spacing: -2px;
+  margin: 16px 0;
+}
+
+.guide-hero h1 span {
+  color: var(--accent);
+}
+
+.guide-hero > p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 680px;
+}
+
+.guide-article {
+  padding: clamp(23px, 5vw, 42px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.guide-article h2 {
+  font: 600 23px 'Space Grotesk', sans-serif;
+  margin: 34px 0 12px;
+}
+
+.guide-article h2:first-child {
+  margin-top: 0;
+}
+
+.guide-article h3 {
+  font: 600 17px 'Space Grotesk', sans-serif;
+  margin: 25px 0 8px;
+}
+
+.guide-article p,
+.guide-article li {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.guide-article p {
+  margin: 12px 0;
+}
+
+.guide-article strong {
+  color: var(--text);
+}
+
+.guide-article ul,
+.guide-article ol {
+  padding-left: 23px;
+  margin: 12px 0 20px;
+}
+
+.guide-article li {
+  padding-left: 5px;
+  margin: 5px 0;
+}
+
+.guide-callout {
+  margin: 25px 0;
+  padding: 20px 22px;
+  border: 1px solid rgba(var(--accent-rgb), .25);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  background: rgba(var(--accent-rgb), .07);
+}
+
+.guide-callout p {
+  margin: 0;
+}
+
+.guide-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid var(--border);
+}
+
+.guide-bottom a {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.guide-bottom a:hover {
+  color: var(--text);
+}
+
+@media (max-width: 760px) {
+  .guide-navbar {
+    height: 70px;
+  }
+
+  .guide-main {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+}
+
+@media (max-width: 520px) {
+  .guide-main {
+    width: calc(100% - 34px);
+  }
+
+  .guide-hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .guide-article {
+    padding: 23px 19px;
+  }
+}
